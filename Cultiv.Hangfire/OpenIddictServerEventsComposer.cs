@@ -10,6 +10,7 @@ public class OpenIddictServerEventsComposer : IComposer
     public void Compose(IUmbracoBuilder builder)
     {
         builder.Services.AddSingleton<OpenIddictServerEventsHandler>();
+        builder.Services.AddSingleton<HangfireDashboardAccess>();
 
         // register event handlers with OpenIddict
         builder.Services.Configure<OpenIddictServerOptions>(options =>

@@ -11,6 +11,8 @@
             public const string CookiesScheme = "Cultiv.Hangfire.CookieScheme";
             public const string CookieName = "Cultiv.Hangfire";
             public const string ClaimType = "HangfireAllowed";
+
+            public const string SectionAlias = "Cultiv.Hangfire.Section";
         }
     }
 }
